@@ -1,0 +1,11 @@
+streamlit>=1.32.0
+torch>=2.1.0
+transformers>=4.40.0
+sentence-transformers>=2.7.0
+faiss-cpu>=1.7.4
+spacy>=3.7.0
+wikipedia>=1.4.0
+plotly>=5.19.0
+numpy>=1.26.0
+scikit-learn>=1.4.0
+datasets>=2.18.0
